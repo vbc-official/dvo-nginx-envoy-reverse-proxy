@@ -1,0 +1,17 @@
+{
+  "name": "dvo-nginx-envoy-reverse-proxy",
+  "displayName": "Nginx and Envoy Reverse Proxy Tuning, HTTP/2, and TLS 1.3 (Tinh chỉnh Reverse Proxy Nginx và Envoy với HTTP/2 và TLS 1.3)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-nginx-envoy-reverse-proxy",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Nginx and Envoy Reverse Proxy Tuning, HTTP/2, and TLS 1.3 | Tinh chỉnh Reverse Proxy Nginx và Envoy với HTTP/2 và TLS 1.3 - Cấu hình reverse proxy Nginx và Envoy hiệu năng cao hỗ trợ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-nginx-envoy-reverse-proxy (Tinh chỉnh Reverse Proxy Nginx và Envoy với HTTP/2 và TLS 1.3) to my current task",
+    "Validate inputs and checklist for dvo-nginx-envoy-reverse-proxy"
+  ]
+}
